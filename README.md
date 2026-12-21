@@ -1,12 +1,24 @@
 ![Reelaris — видеомонтаж и анимация для Codex и Claude](showcase/reelaris-cover.png)
 
-# Reelaris
+# Reelaris 4.0
 
-Монтаж, анимация и разбор видео в **Codex и Claude Code**. Один скилл помогает выбрать стиль, подготовить сценарий, собрать исходники, добавить графику и звук и экспортировать ролик. Для **Claude в браузере** есть компактный установочный архив.
+**Один скилл для монтажа в Codex и Claude.** Леонид собрал здесь свои инструкции по работе с видео, 10 авторских стилей и точные копии 161 скилла из 17 репозиториев GitHub. Reelaris помогает разобрать референс, выбрать дубли, собрать ролик, добавить звук и титры, проверить MP4 и сохранить проект для правок.
 
-[**Скачать полный комплект**](https://github.com/leoaic0nt3nt/reelaris/releases/latest/download/Reelaris-Full.zip) · [**Вся галерея**](GALLERY.md) · [Установка](#установка) · [Команды](#команды) · [@leo_ai_content](https://t.me/leo_ai_content)
+[**Выпуски на GitHub**](https://github.com/leoaic0nt3nt/reelaris/releases) · [Установка](#установка) · [Выбор скилла](reelaris/references/ORIGINALS.md) · [Галерея](GALLERY.md) · [Команды](#команды)
 
-Внутри объединены **rea-video**, **Awesome Claude Video Skills** и наш **Codex Animation Studio**. Оба GitHub-репозитория входят целиком обычными папками, вместе с кодом, документацией и медиапримерами. В полном ZIP лежит та же коллекция. [Состав и авторы](reelaris/vendor/SOURCES.md)
+По вопросам живой съёмки можно написать Леониду, автору Reelaris, в Telegram — [@leo_ai_content](https://t.me/leo_ai_content).
+
+## Что внутри
+
+| Задача | Встроенные скиллы и наборы |
+| --- | --- |
+| Собрать короткий ролик, интервью, выпуск на YouTube | Claude Video Editing Skills от Viprasol и Coley, ChatGPT Video Editing Skills для Codex, Herk Edit Kit, Ghost Editor, Video Agent Skills, AI Video Editing Skill |
+| Разобрать референс и восстановить монтаж по слоям | rea-video, reav, Reverse Any Video из HyperFrames |
+| Нарезать материал, синхронизировать камеры, обработать звук | FFmpeg Skill, OpenMontage, ChatCut |
+| Сделать титры, графику и анимацию | HyperFrames, OpenMotion, Claude Remotion Skill |
+| Сохранить свой процесс монтажа как новый скилл | Skill Creator от OpenAI и Skill Creator от Anthropic |
+
+Внутри лежат полные копии выбранных скиллов со всеми файлами из их папок. Reelaris открывает нужные инструкции локально. Для части операций требуются сторонние программы или подписки. [Все 17 источников, версии и лицензии](reelaris/vendor/SOURCES.md) · [Реестр 161 скилла](reelaris/upstream/PACKS.json)
 
 ## Галерея возможностей
 
@@ -101,7 +113,7 @@ rea-video показывает, из чего собран референс. В 
 
 ## Установка
 
-1. Скачай [Reelaris-Full.zip](https://github.com/leoaic0nt3nt/reelaris/releases/latest/download/Reelaris-Full.zip) и распакуй.
+1. Распакуй `Reelaris-Full.zip` версии 4.0. Если ты уже читаешь этот файл из распакованного архива, папка `reelaris` лежит рядом.
 2. Скопируй всю папку `reelaris` в каталог скиллов выбранного ассистента.
 3. Открой новый чат и вызови `$reelaris` в Codex или `/reelaris` в Claude Code.
 
@@ -112,7 +124,7 @@ rea-video показывает, из чего собран референс. В 
 
 На Windows `~` обозначает домашнюю папку пользователя. При обновлении убери прежнюю версию скилла из активного каталога после установки Reelaris.
 
-**Claude в браузере.** Загрузи [Reelaris-Claude.zip](https://github.com/leoaic0nt3nt/reelaris/releases/latest/download/Reelaris-Claude.zip) через Customize → Skills → Create skill → Upload a skill. Включи создание файлов и исполнение кода в настройках. Компактный ZIP содержит инструкции, код движка, стили и каталог. Медиа и звуковая библиотека входят в полный ZIP. Возможности рендера зависят от среды исполнения. [Установка скиллов Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+**Claude в браузере.** Загрузи `Reelaris-Claude.zip` версии 4.0 через Customize → Skills → Create skill → Upload a skill. Включи создание файлов и исполнение кода в настройках. Компактный ZIP содержит все 17 пакетов, инструкции, код движка, стили и каталог. Видео из старой галереи и библиотека звуков Agent Video Editor входят в полный ZIP. Возможности рендера зависят от среды исполнения. [Установка скиллов Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 Для работы с видео нужны FFmpeg и FFprobe. Для HTML/React-анимации — Node.js 22+, npm и Chromium. Для rea-video — Python и uv. Выбирай нужный движок под задачу. [Установка зависимостей и команды](reelaris/references/ENGINES.md)
 
@@ -131,11 +143,22 @@ rea-video показывает, из чего собран референс. В 
 | `/reverse`, `/remake` | Разбирает референс или переносит его приёмы |
 | `/voice`, `/captions` | Готовит озвучку, транскрипт и субтитры |
 | `/preview`, `/export` | Показывает черновик или экспортирует финал |
-| `/tools` | Подбирает дополнение из коллекции |
+| `/tools`, `/skills` | Подбирает встроенный инструмент, показывает источник и версию |
+| `/shoot` | Помогает выбрать площадку и команду для живой съёмки |
 
 Можно приложить готовый голос или подключить ElevenLabs. Ключ хранится в локальной среде, синтез использует лимит аккаунта. [Голос и звук](reelaris/references/AUDIO.md) · [Полное меню](reelaris/references/COMMANDS.md)
 
-## Полные исходники внутри
+## Как проверить копии
+
+Из корня распакованного полного комплекта можно найти обе версии Skill Creator, прочитать оригинал Reverse Any Video и проверить SHA-256 всех пакетов.
+
+```sh
+python3 reelaris/scripts/originals.py list skill-creator
+python3 reelaris/scripts/originals.py read hyperframes/reverse-any-video
+python3 reelaris/scripts/originals.py verify
+```
+
+## Архивы прежней версии
 
 | Источник | Папка | Оригинальный коммит |
 | --- | --- | --- |
@@ -143,7 +166,7 @@ rea-video показывает, из чего собран референс. В 
 | Awesome Claude Video Skills | [Каталог, README и все превью](reelaris/upstream/awesome-claude-video-skills) | `84d8681` |
 | Codex Animation Studio | [Исходный архив](reelaris/upstream/Codex_Animation_Studio-original.zip) | Пользовательская версия |
 
-Оригинальные файлы обоих репозиториев сверены побайтово. Каталог помогает выбрать и подключить подходящий проект. Рендеры HyperFrames и Remotion и локальный разбор rea-video проверялись на macOS. Подключение ElevenLabs проверено на имитации API.
+Эти материалы сохранены для повторения прежних примеров. Каталог состоит из ссылок на внешние проекты. Для нового разбора в Reelaris есть отдельный [пакет rea-video](reelaris/upstream/packs/rea-video.zip).
 
 ## Все проекты по категориям
 

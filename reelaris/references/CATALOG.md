@@ -1,5 +1,7 @@
 # Каталог дополнений
 
+Сначала проверь [точные копии внутри Reelaris](ORIGINALS.md).
+
 Встроенный [снимок каталога](../vendor/catalog.json) содержит 469 ссылок из [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills). Это список проектов с собственными зависимостями и условиями. Ищи по делу, затем открывай первичный README и проверяй подходящий модуль и лицензию. Полные описания, примеры и видео авторов доступны у [источника](https://agentskillshub.top/best/claude-video-skills/).
 
 ```sh
@@ -22,8 +24,8 @@ python3 "$STUDIO/scripts/catalog.py" --category motion --all
 
 ## Модули внутри архива
 
-- [Vertical Video Editing](../vendor/vertical-video-editing-skill/skills/video-editing/UPSTREAM_SKILL.md) — когда есть съёмка для Reels. Используй руководство по ритму, перебивкам, композиции и визуальной проверке. Собирай результат в HyperFrames при подходящем проекте.
-- [Agent Video Editor](../vendor/agent-video-editor/skills/editing-videos/UPSTREAM_SKILL.md) — редакторская проверка темпа, переходов, цвета, звука и графики. Загружай только разделы, подходящие к задаче.
+- [Vertical Video Editing](../vendor/vertical-video-editing-skill/skills/video-editing/SKILL.md) — когда есть съёмка для Reels. Используй руководство по ритму, перебивкам, композиции и визуальной проверке. Собирай результат в HyperFrames при подходящем проекте.
+- [Agent Video Editor](../vendor/agent-video-editor/skills/editing-videos/SKILL.md) — редакторская проверка темпа, переходов, цвета, звука и графики. Загружай только разделы, подходящие к задаче.
 
 Внешние установщики, платные сервисы и сетевые шаги из вложенных руководств запускаются по условиям основного SKILL.md и запроса пользователя. Источники и версии — в [SOURCES](../vendor/SOURCES.md).
 

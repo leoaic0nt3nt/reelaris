@@ -1,0 +1,395 @@
+{
+  "claude-studio": {
+    "title": "Claude Video Editing Skills · Video Studio",
+    "repo": "Viprasol-Tech/claude-video-editing-skills",
+    "commit": "0964d1688cfb61fe6b41856a4005ba0072bc1a9e",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 264,
+    "sha256": "34c22e746fe8ec3cec4c0a7353d4b4941b2708e53aacede2cb6b5267e4024517",
+    "skills": {
+      "accessibility-pack": "plugins/video-studio/skills/accessibility-pack/SKILL.md",
+      "ad-ladder": "plugins/video-studio/skills/ad-ladder/SKILL.md",
+      "asmr-video": "plugins/video-studio/skills/asmr-video/SKILL.md",
+      "before-after": "plugins/video-studio/skills/before-after/SKILL.md",
+      "bold-bounce": "plugins/video-studio/skills/bold-bounce/SKILL.md",
+      "brand-film": "plugins/video-studio/skills/brand-film/SKILL.md",
+      "chaos-stack": "plugins/video-studio/skills/chaos-stack/SKILL.md",
+      "chapter-pro": "plugins/video-studio/skills/chapter-pro/SKILL.md",
+      "cinematic-phone": "plugins/video-studio/skills/cinematic-phone/SKILL.md",
+      "clip-miner-pro": "plugins/video-studio/skills/clip-miner-pro/SKILL.md",
+      "clip-miner": "plugins/video-studio/skills/clip-miner/SKILL.md",
+      "comic-panel": "plugins/video-studio/skills/comic-panel/SKILL.md",
+      "concert-multicam": "plugins/video-studio/skills/concert-multicam/SKILL.md",
+      "conference-talk": "plugins/video-studio/skills/conference-talk/SKILL.md",
+      "countdown-list": "plugins/video-studio/skills/countdown-list/SKILL.md",
+      "course-module": "plugins/video-studio/skills/course-module/SKILL.md",
+      "data-story": "plugins/video-studio/skills/data-story/SKILL.md",
+      "depth-type": "plugins/video-studio/skills/depth-type/SKILL.md",
+      "device-fly": "plugins/video-studio/skills/device-fly/SKILL.md",
+      "doc-real": "plugins/video-studio/skills/doc-real/SKILL.md",
+      "dual-subs": "plugins/video-studio/skills/dual-subs/SKILL.md",
+      "editor-handoff": "plugins/video-studio/skills/editor-handoff/SKILL.md",
+      "editorial-cards": "plugins/video-studio/skills/editorial-cards/SKILL.md",
+      "essay-mode": "plugins/video-studio/skills/essay-mode/SKILL.md",
+      "event-promo": "plugins/video-studio/skills/event-promo/SKILL.md",
+      "event-recap": "plugins/video-studio/skills/event-recap/SKILL.md",
+      "faceless-explainer": "plugins/video-studio/skills/faceless-explainer/SKILL.md",
+      "fashion-lookbook": "plugins/video-studio/skills/fashion-lookbook/SKILL.md",
+      "finishing-pro": "plugins/video-studio/skills/finishing-pro/SKILL.md",
+      "fitness-video": "plugins/video-studio/skills/fitness-video/SKILL.md",
+      "frame-studio": "plugins/video-studio/skills/frame-studio/SKILL.md",
+      "gaming-vod": "plugins/video-studio/skills/gaming-vod/SKILL.md",
+      "glass-ribbon": "plugins/video-studio/skills/glass-ribbon/SKILL.md",
+      "glow-cutout": "plugins/video-studio/skills/glow-cutout/SKILL.md",
+      "grid-stage": "plugins/video-studio/skills/grid-stage/SKILL.md",
+      "halo-cut": "plugins/video-studio/skills/halo-cut/SKILL.md",
+      "highlighter-study": "plugins/video-studio/skills/highlighter-study/SKILL.md",
+      "hook-lab": "plugins/video-studio/skills/hook-lab/SKILL.md",
+      "interview-doc": "plugins/video-studio/skills/interview-doc/SKILL.md",
+      "kids-content": "plugins/video-studio/skills/kids-content/SKILL.md",
+      "kinetic-launch": "plugins/video-studio/skills/kinetic-launch/SKILL.md",
+      "localise-dub": "plugins/video-studio/skills/localise-dub/SKILL.md",
+      "logo-sting": "plugins/video-studio/skills/logo-sting/SKILL.md",
+      "longform-retention": "plugins/video-studio/skills/longform-retention/SKILL.md",
+      "loop-ambient": "plugins/video-studio/skills/loop-ambient/SKILL.md",
+      "lyric-video": "plugins/video-studio/skills/lyric-video/SKILL.md",
+      "memorial-tribute": "plugins/video-studio/skills/memorial-tribute/SKILL.md",
+      "micro-drama": "plugins/video-studio/skills/micro-drama/SKILL.md",
+      "minimal-mono": "plugins/video-studio/skills/minimal-mono/SKILL.md",
+      "music-video": "plugins/video-studio/skills/music-video/SKILL.md",
+      "neon-marquee": "plugins/video-studio/skills/neon-marquee/SKILL.md",
+      "neon-orbit": "plugins/video-studio/skills/neon-orbit/SKILL.md",
+      "news-desk": "plugins/video-studio/skills/news-desk/SKILL.md",
+      "news-explainer": "plugins/video-studio/skills/news-explainer/SKILL.md",
+      "paper-cut": "plugins/video-studio/skills/paper-cut/SKILL.md",
+      "platform-pack": "plugins/video-studio/skills/platform-pack/SKILL.md",
+      "pod-frame": "plugins/video-studio/skills/pod-frame/SKILL.md",
+      "podcast-episode": "plugins/video-studio/skills/podcast-episode/SKILL.md",
+      "poster-pop": "plugins/video-studio/skills/poster-pop/SKILL.md",
+      "product-review": "plugins/video-studio/skills/product-review/SKILL.md",
+      "product-spotlight": "plugins/video-studio/skills/product-spotlight/SKILL.md",
+      "quote-card-reel": "plugins/video-studio/skills/quote-card-reel/SKILL.md",
+      "reaction-duet": "plugins/video-studio/skills/reaction-duet/SKILL.md",
+      "real-estate-tour": "plugins/video-studio/skills/real-estate-tour/SKILL.md",
+      "recipe-video": "plugins/video-studio/skills/recipe-video/SKILL.md",
+      "regional-devotional": "plugins/video-studio/skills/regional-devotional/SKILL.md",
+      "retention-reel": "plugins/video-studio/skills/retention-reel/SKILL.md",
+      "saas-launch-demo": "plugins/video-studio/skills/saas-launch-demo/SKILL.md",
+      "scene-editor": "plugins/video-studio/skills/scene-editor/SKILL.md",
+      "short-film-finisher": "plugins/video-studio/skills/short-film-finisher/SKILL.md",
+      "soft-gradient": "plugins/video-studio/skills/soft-gradient/SKILL.md",
+      "split-proof": "plugins/video-studio/skills/split-proof/SKILL.md",
+      "sports-highlight": "plugins/video-studio/skills/sports-highlight/SKILL.md",
+      "sticker-pop": "plugins/video-studio/skills/sticker-pop/SKILL.md",
+      "swiss-poster": "plugins/video-studio/skills/swiss-poster/SKILL.md",
+      "terminal-tech": "plugins/video-studio/skills/terminal-tech/SKILL.md",
+      "testimonial-card": "plugins/video-studio/skills/testimonial-card/SKILL.md",
+      "testimonial-film": "plugins/video-studio/skills/testimonial-film/SKILL.md",
+      "trailer-teaser": "plugins/video-studio/skills/trailer-teaser/SKILL.md",
+      "travel-cinematic": "plugins/video-studio/skills/travel-cinematic/SKILL.md",
+      "tutorial-screen": "plugins/video-studio/skills/tutorial-screen/SKILL.md",
+      "tutorial-steps": "plugins/video-studio/skills/tutorial-steps/SKILL.md",
+      "ugc-ad-kit": "plugins/video-studio/skills/ugc-ad-kit/SKILL.md",
+      "ugc-ad-matrix": "plugins/video-studio/skills/ugc-ad-matrix/SKILL.md",
+      "versions-review": "plugins/video-studio/skills/versions-review/SKILL.md",
+      "vhs-tape": "plugins/video-studio/skills/vhs-tape/SKILL.md",
+      "video-director": "plugins/video-studio/skills/video-director/SKILL.md",
+      "video-essay": "plugins/video-studio/skills/video-essay/SKILL.md",
+      "video-studio-core": "plugins/video-studio/skills/video-studio-core/SKILL.md",
+      "vlog": "plugins/video-studio/skills/vlog/SKILL.md",
+      "vox-pop": "plugins/video-studio/skills/vox-pop/SKILL.md",
+      "wedding-highlight": "plugins/video-studio/skills/wedding-highlight/SKILL.md",
+      "wedding-india": "plugins/video-studio/skills/wedding-india/SKILL.md",
+      "whiteboard-host": "plugins/video-studio/skills/whiteboard-host/SKILL.md",
+      "y2k-chrome": "plugins/video-studio/skills/y2k-chrome/SKILL.md"
+    }
+  },
+  "codex-edit": {
+    "title": "ChatGPT Video Editing Skills · Codex",
+    "repo": "Jaycheng1103/chatgpt-video-editing-skills",
+    "commit": "ca2c5260ad1eea70f1ce4a64a204a4f660bb4fb2",
+    "license": "MIT",
+    "notices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICE.md"
+    ],
+    "files": 28,
+    "sha256": "074f6d22717676e68153f337957a8b829e72efc5629f0596099835c5906ea7b4",
+    "skills": {
+      "chatgpt-short-video-editor": "skills/chatgpt-short-video-editor/SKILL.md",
+      "chatgpt-video-editing-setup": "skills/chatgpt-video-editing-setup/SKILL.md"
+    }
+  },
+  "hyperframes": {
+    "title": "HyperFrames · Reverse Any Video",
+    "repo": "heygen-com/hyperframes",
+    "commit": "59f8b5040bc9b0ebcd7a24cd7b6f853b33d9ec6b",
+    "license": "Apache-2.0",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 345,
+    "sha256": "a7e887ec84f60d7c20606ff1d79f9d946acad727be210b0ccf4611c9138bd13a",
+    "skills": {
+      "figma": "skills/figma/SKILL.md",
+      "hyperframes-cli": "skills/hyperframes-cli/SKILL.md",
+      "hyperframes-registry": "skills/hyperframes-registry/SKILL.md",
+      "hyperframes": "skills/hyperframes/SKILL.md",
+      "media-use": "skills/media-use/SKILL.md",
+      "remotion-to-hyperframes": "skills/remotion-to-hyperframes/SKILL.md",
+      "reverse-any-video": "skills/reverse-any-video/SKILL.md",
+      "slideshow": "skills/slideshow/SKILL.md",
+      "style-sampling": "skills/style-sampling/SKILL.md"
+    }
+  },
+  "rea-video": {
+    "title": "rea-video",
+    "repo": "JuneYaooo/rea-video",
+    "commit": "951275620a906f2aa16bd071af1c50aecc89be0d",
+    "license": "Apache-2.0",
+    "notices": [
+      "LICENSE",
+      "NOTICE"
+    ],
+    "files": 114,
+    "sha256": "06a6008cbbb5a92229e6076f07c49c64ef825438a1eed66a778b21c216f6a9f5",
+    "skills": {
+      "rea-video": "skills/rea-video/SKILL.md"
+    },
+    "note": "Полный скилл и код CLI. Снимок для прежних демо и отчётов сохранён в upstream/rea-video."
+  },
+  "creator-openai": {
+    "title": "Skill Creator · OpenAI",
+    "repo": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "license": "Apache-2.0",
+    "notices": [
+      "skills/.system/skill-creator/LICENSE.txt"
+    ],
+    "files": 7,
+    "sha256": "e5d6c20ce3acdc028f62cf497e11b31d57c2f67d6cdef4ab5bc8e710b6b68063",
+    "skills": {
+      "skill-creator": "skills/.system/skill-creator/SKILL.md"
+    }
+  },
+  "creator-anthropic": {
+    "title": "Skill Creator · Anthropic",
+    "repo": "anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "Apache-2.0",
+    "notices": [
+      "skills/skill-creator/LICENSE.txt"
+    ],
+    "files": 18,
+    "sha256": "9d7fd449aec9cb91f88d95d4624b22f3e1602fdb1969294692d63a9700a68655",
+    "skills": {
+      "skill-creator": "skills/skill-creator/SKILL.md"
+    }
+  },
+  "openmontage": {
+    "title": "OpenMontage",
+    "repo": "OpenMontageInc/OpenMontage",
+    "commit": "4daa0566053be270ee6109dee0b0c940bcce7301",
+    "license": "AGPL-3.0",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 9,
+    "sha256": "11649a7c6ce105335e193b3a2271d35ead8fdf9c84ede075bd27cec218961a4b",
+    "skills": {
+      "ffmpeg": ".agents/skills/ffmpeg/SKILL.md",
+      "video-edit": ".agents/skills/video-edit/SKILL.md",
+      "video-translate": ".agents/skills/video-translate/SKILL.md",
+      "video-understand": ".agents/skills/video-understand/SKILL.md"
+    },
+    "note": "Отдельные неизменённые модули в исходном виде."
+  },
+  "herk": {
+    "title": "Herk Edit Kit",
+    "repo": "nateherkai/herk-edit-kit",
+    "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+    "license": "MIT + Pipeline Use Permission",
+    "notices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "licenses/HYPERFRAMES-LICENSE",
+      "licenses/PIPELINE-USE-PERMISSION.txt"
+    ],
+    "files": 486,
+    "sha256": "96ca0b7c14ab2009e0f7fce5be287575554f33da21c8e181f906cccc0ab075ed",
+    "skills": {
+      "cut-mistakes": ".agents/skills/cut-mistakes/SKILL.md",
+      "cut-silences": ".agents/skills/cut-silences/SKILL.md",
+      "edit-video": ".agents/skills/edit-video/SKILL.md",
+      "hyperframes-video-beats": ".agents/skills/hyperframes-video-beats/SKILL.md",
+      "motion-showreel": ".agents/skills/motion-showreel/SKILL.md",
+      "short-form-edit": ".agents/skills/short-form-edit/SKILL.md",
+      "short-form-video": ".agents/skills/short-form-video/SKILL.md",
+      "video-storytelling": ".agents/skills/video-storytelling/SKILL.md"
+    },
+    "note": "Без фирменных материалов AIS и сторонних демонстрационных роликов."
+  },
+  "ffmpeg-skill": {
+    "title": "FFmpeg Skill",
+    "repo": "kajisho5/ffmpeg-skill",
+    "commit": "69925be3fd4041630b760909738442b5b3cdc516",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 98,
+    "sha256": "9c78ecd84380adb96d054417a79dffd71dd375c493df930b8429cce6a07cc606",
+    "skills": {
+      "ffmpeg-skill": "skills/ffmpeg-skill/SKILL.md"
+    },
+    "note": "Полный скилл плагина с корневой инструкцией, скриптами и справочниками."
+  },
+  "openmotion": {
+    "title": "OpenMotion",
+    "repo": "nexu-io/openmotion",
+    "commit": "056d8855a794922838407415eeeec470f2392a02",
+    "license": "Apache-2.0",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 72,
+    "sha256": "12398832f06279faebd67c21ed5b43fb9df2a176048abeae9d8fd648ba0634f8",
+    "skills": {
+      "openmotion-design": "skills/openmotion-design/SKILL.md",
+      "openmotion-director": "skills/openmotion-director/SKILL.md",
+      "openmotion-media": "skills/openmotion-media/SKILL.md",
+      "openmotion-production": "skills/openmotion-production/SKILL.md",
+      "openmotion-recreate": "skills/openmotion-recreate/SKILL.md",
+      "openmotion-template-to-video": "skills/openmotion-template-to-video/SKILL.md",
+      "openmotion-video-to-template": "skills/openmotion-video-to-template/SKILL.md",
+      "openmotion": "skills/openmotion/SKILL.md"
+    }
+  },
+  "ghost-editor": {
+    "title": "Ghost Editor",
+    "repo": "kurbaitaev/ghost-editor",
+    "commit": "8b9a3c5f9fd2ced7458c26c773351909412d894c",
+    "license": "MIT",
+    "notices": [
+      "LICENSE",
+      "references/UPSTREAM-LICENSE"
+    ],
+    "files": 194,
+    "sha256": "d5ef2208b404e296349604d6769025d115f4a1e813396a03de42186ffd87f1f8",
+    "skills": {
+      "ghost-editor": "SKILL.md"
+    }
+  },
+  "chatcut": {
+    "title": "ChatCut · Codex",
+    "repo": "ChatCut-Inc/agent-plugin",
+    "commit": "7354dc0ad0d2122efbb1d69ed6094ed723e5dbd9",
+    "license": "Apache-2.0",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 47,
+    "sha256": "4677d8da9bcb5a673d5a12c1d80fa6db2a6eb096f532a9080aa758afb8657b55",
+    "skills": {
+      "asset-import": "codex/skills/asset-import/SKILL.md",
+      "chatcut-plugin-basics": "codex/skills/chatcut-plugin-basics/SKILL.md",
+      "create-motion-graphics": "codex/skills/create-motion-graphics/SKILL.md",
+      "digital-human": "codex/skills/digital-human/SKILL.md",
+      "export": "codex/skills/export/SKILL.md",
+      "get-started": "codex/skills/get-started/SKILL.md",
+      "known-errors": "codex/skills/known-errors/SKILL.md",
+      "multicam-sync": "codex/skills/multicam-sync/SKILL.md",
+      "music": "codex/skills/music/SKILL.md",
+      "product-help": "codex/skills/product-help/SKILL.md",
+      "shader-gen": "codex/skills/shader-gen/SKILL.md",
+      "talking-head-guide": "codex/skills/talking-head-guide/SKILL.md",
+      "transcription": "codex/skills/transcription/SKILL.md",
+      "verification": "codex/skills/verification/SKILL.md",
+      "video-gen": "codex/skills/video-gen/SKILL.md",
+      "video-remake": "codex/skills/video-remake/SKILL.md",
+      "video-translation": "codex/skills/video-translation/SKILL.md",
+      "visual-analysis": "codex/skills/visual-analysis/SKILL.md",
+      "voice": "codex/skills/voice/SKILL.md",
+      "widget-forms": "codex/skills/widget-forms/SKILL.md"
+    },
+    "note": "Для операций в ChatCut требуется подключение его инструментов."
+  },
+  "claude-remotion": {
+    "title": "Claude Remotion Skill",
+    "repo": "haidrrrry/claude-remotion-skill",
+    "commit": "f76b998b8835f4f5a89e2485b531497dffc0c407",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 5,
+    "sha256": "952b708418200ae7a958947f25c891b921e5855de1a0e69122cd45e9d2260db5",
+    "skills": {
+      "remotion-motion-graphics": "remotion-motion-graphics/SKILL.md"
+    }
+  },
+  "reav": {
+    "title": "reav",
+    "repo": "kunchenguid/reav",
+    "commit": "47d114553590e635e307c5e730adf52bfeeb77f6",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 84,
+    "sha256": "eccc60e2d23c3bbe656caf8f58cb920cee8ab88202e92498554004fef138e94c",
+    "skills": {
+      "reav": "skills/reav/SKILL.md"
+    }
+  },
+  "coley": {
+    "title": "Claude Video Editing Skills · Coley",
+    "repo": "coleygrantham/claude-video-editing-skills",
+    "commit": "7acf65be230d1445c329e78f2a03e0488f812ab5",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 120,
+    "sha256": "7ac165ffaf6cc7b35609d501bd650837c06832117a4e1b6f6e4e2afddc051dbf",
+    "skills": {
+      "edit-longform": "skills/edit-longform/SKILL.md",
+      "edit-shorts": "skills/edit-shorts/SKILL.md"
+    }
+  },
+  "video-agent": {
+    "title": "Video Agent Skills",
+    "repo": "Melvynx/video-agent-skills",
+    "commit": "537c354e2429210a93b0dba8128624556362465a",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 12,
+    "sha256": "7a2e299c3f407ca02ae8cbb862b8da40a055ac53d4d68e58d5c2cd65613e9b12",
+    "skills": {
+      "broll": "skills/broll/SKILL.md",
+      "clips": "skills/clips/SKILL.md",
+      "editing": "skills/editing/SKILL.md",
+      "short-translate": "skills/short-translate/SKILL.md",
+      "youtube-editing": "skills/youtube-editing/SKILL.md"
+    }
+  },
+  "vlog": {
+    "title": "AI Video Editing Skill",
+    "repo": "znyupup/ai-video-editing-skill",
+    "commit": "b6429ab550a64c595dc68d42c47cf2b489a50619",
+    "license": "MIT",
+    "notices": [
+      "LICENSE"
+    ],
+    "files": 10,
+    "sha256": "7996c6e3eee079072be8c1047a1fc199afab5f3e89c16ae14f2e3fac5d3ccfae",
+    "skills": {
+      "vlog-auto-edit": "SKILL.md"
+    }
+  }
+}

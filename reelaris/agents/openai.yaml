@@ -1,5 +1,5 @@
 interface:
   display_name: "Reelaris"
-  short_description: "Монтаж, озвучка и анимация до готового MP4"
+  short_description: "161 скилл с GitHub и авторские инструкции Леонида по монтажу"
   brand_color: "#C7FB6F"
   default_prompt: "Используй $reelaris и помоги выбрать, с чего начать мой ролик."
