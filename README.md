@@ -4,7 +4,9 @@
 
 **Один скилл для монтажа в Codex и Claude.** Леонид собрал здесь свои инструкции по работе с видео, 10 авторских стилей и точные копии 161 скилла из 17 репозиториев GitHub. Reelaris помогает разобрать референс, выбрать дубли, собрать ролик, добавить звук и титры, проверить MP4 и сохранить проект для правок.
 
-[**Выпуски на GitHub**](https://github.com/leoaic0nt3nt/reelaris/releases) · [Установка](#установка) · [Выбор скилла](reelaris/references/ORIGINALS.md) · [Галерея](GALLERY.md) · [Команды](#команды)
+[**Скачать для Codex и Claude Code**](https://github.com/leoaic0nt3nt/reelaris/releases/download/v4.0.0/Reelaris-Full.zip) · [**Скачать для Claude в браузере**](https://github.com/leoaic0nt3nt/reelaris/releases/download/v4.0.0/Reelaris-Claude.zip) · [Релиз 4.0](https://github.com/leoaic0nt3nt/reelaris/releases/tag/v4.0.0)
+
+[Установка](#установка) · [Выбор скилла](reelaris/references/ORIGINALS.md) · [Галерея](GALLERY.md) · [Команды](#команды)
 
 По вопросам живой съёмки можно написать Леониду, автору Reelaris, в Telegram — [@leo_ai_content](https://t.me/leo_ai_content).
 
@@ -113,7 +115,7 @@ rea-video показывает, из чего собран референс. В 
 
 ## Установка
 
-1. Распакуй `Reelaris-Full.zip` версии 4.0. Если ты уже читаешь этот файл из распакованного архива, папка `reelaris` лежит рядом.
+1. Распакуй [Reelaris-Full.zip](https://github.com/leoaic0nt3nt/reelaris/releases/download/v4.0.0/Reelaris-Full.zip). Если ты уже читаешь этот файл из распакованного архива, папка `reelaris` лежит рядом.
 2. Скопируй всю папку `reelaris` в каталог скиллов выбранного ассистента.
 3. Открой новый чат и вызови `$reelaris` в Codex или `/reelaris` в Claude Code.
 
@@ -124,7 +126,7 @@ rea-video показывает, из чего собран референс. В 
 
 На Windows `~` обозначает домашнюю папку пользователя. При обновлении убери прежнюю версию скилла из активного каталога после установки Reelaris.
 
-**Claude в браузере.** Загрузи `Reelaris-Claude.zip` версии 4.0 через Customize → Skills → Create skill → Upload a skill. Включи создание файлов и исполнение кода в настройках. Компактный ZIP содержит все 17 пакетов, инструкции, код движка, стили и каталог. Видео из старой галереи и библиотека звуков Agent Video Editor входят в полный ZIP. Возможности рендера зависят от среды исполнения. [Установка скиллов Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+**Claude в браузере.** Загрузи [Reelaris-Claude.zip](https://github.com/leoaic0nt3nt/reelaris/releases/download/v4.0.0/Reelaris-Claude.zip) через Customize → Skills → Create skill → Upload a skill. Включи создание файлов и исполнение кода в настройках. Компактный ZIP содержит все 17 пакетов, инструкции, код движка, стили и каталог. Видео из старой галереи и библиотека звуков Agent Video Editor входят в полный ZIP. Возможности рендера зависят от среды исполнения. [Установка скиллов Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 Для работы с видео нужны FFmpeg и FFprobe. Для HTML/React-анимации — Node.js 22+, npm и Chromium. Для rea-video — Python и uv. Выбирай нужный движок под задачу. [Установка зависимостей и команды](reelaris/references/ENGINES.md)
 
